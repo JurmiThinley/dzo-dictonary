@@ -1,5 +1,56 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+# Dzongkha Dictionary
+
+A learner's dictionary for **Dzongkha** (རྫོང་ཁ), the national language of Bhutan.
+
+Each entry will show the word in Dzongkha script, a romanized spelling, the
+English meaning and, later, audio of a native speaker saying it.
+
+This is the first section of a larger hub for Bhutanese language and culture.
+
+> 🚧 **Early development.** The site is being built step by step as a learning
+> project. Features below are planned, not finished.
+
+## Planned features
+
+- Search by Dzongkha, romanized spelling or English
+- A page for each word
+- Pronunciation audio recorded with native speakers
+- Word list checked by a native speaker
+
+Later: learning the script, collections on dzongs, places and festivals,
+reading tools and more.
+
+## Built with
+
+- [Next.js](https://nextjs.org) (App Router)
+- [TypeScript](https://www.typescriptlang.org)
+- [Tailwind CSS](https://tailwindcss.com)
+
+## Run it locally
+
+You need [Node.js](https://nodejs.org) 20 or newer.
+
+```bash
+git clone https://github.com/JurmiThinley/dzo-dictonary.git
+cd dzo-dictonary
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+## Contributing
+
+Spotted a wrong word or spelling? Please open an
+[issue](https://github.com/JurmiThinley/dzo-dictonary/issues).
+Corrections from Dzongkha speakers are very welcome.
+
+## License
+
+Not decided yet.
+
 ## Getting Started
 
 First, run the development server:
